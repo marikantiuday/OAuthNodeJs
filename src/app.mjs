@@ -46,7 +46,7 @@ app.use(helmet({
     hsts: { maxAge: 31536000, includeSubDomains: true, preload: true },
 }));
 
-// session BEFORE passport
+// session BEFORE passport OAuth
 
 app.use(session({
     secret: process.env.SESSION_SECRET,
